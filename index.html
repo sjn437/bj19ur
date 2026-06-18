@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ePortfolio for Sanjana Chaudhary - CET138 Full Stack Development">
+    <meta name="theme-color" content="#001f3f">
+    <title>Sanjana Chaudhary | Full Stack ePortfolio</title>
+
+    <!-- Google Fonts: Inter (body) + Space Grotesk (headings) + JetBrains Mono (code) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Highlight.js (Atom One Dark Theme) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/atom-one-dark.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Skip link for accessibility -->
+    <a href="#main-content" class="visually-hidden-focusable skip-link">Skip to main content</a>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Keyboard Shortcut Toast Notification -->
+    <div id="shortcutToast" class="shortcut-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm" id="mainNav" aria-label="Primary navigation">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">Sanjana Chaudhary</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars text-accent fs-3" aria-hidden="true"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#sec1">1. Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sec2">2. HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sec3">3. CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sec4">4. Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sec5">5. JavaScript</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sec6">Best Practices</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <button id="themeToggle" class="btn btn-outline-accent rounded-circle" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle Dark Mode (D)">
+                            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section d-flex align-items-center position-relative">
+        <div class="container text-center position-relative z-1">
+            <span class="badge bg-accent text-primary-dark mb-3 px-3 py-2 rounded-pill fw-bold shadow-sm">CET-138 Assignment: 1</span>
+            <h1 class="hero-title fw-bold mb-3 title-text">Hi, I'm Sanjana.</h1>
+            <p class="hero-subtitle mb-3 mx-auto">Full Stack Developer · Student ID <span class="font-mono text-accent fw-semibold">bj19ur</span></p>
+            <p class="lead mb-4 max-w-700 mx-auto text-muted-theme">
+                Passionate about building accessible, responsive, and dynamic web applications &mdash; from clean semantic markup to secure server-side logic.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="#sec1" class="btn btn-accent fw-semibold px-4 py-2 rounded-pill shadow-sm">
+                    <i class="fa-solid fa-rocket me-2" aria-hidden="true"></i>Explore Portfolio
+                </a>
+                <a href="#sec5" class="btn btn-outline-accent fw-semibold px-4 py-2 rounded-pill">
+                    <i class="fa-solid fa-code me-2" aria-hidden="true"></i>See Live Demos
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="container py-5">
+
+        <!-- SECTION 1: Full Stack -->
+        <section id="sec1" class="mb-5 pt-5 content-section" aria-labelledby="sec1-title">
+            <div class="section-header text-center mb-5">
+                <h2 id="sec1-title" class="section-title fw-bold title-text">1. Full Stack Development</h2>
+                <div class="header-line" aria-hidden="true"></div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-book-open text-accent me-3" aria-hidden="true"></i>Introduction</h3>
+                <p class="lead-body text-muted-theme">Full stack development bridges the visual world of the user interface with the logical world of servers and databases. A full stack developer has the versatility to design a responsive frontend, construct secure backend API routes, and optimize database schemas, effectively overseeing the entire lifecycle of a dynamic web application.</p>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-lightbulb text-accent me-3" aria-hidden="true"></i>Key Concepts</h3>
+                <div class="row g-4">
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-desktop fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Frontend Layer</h4><p class="small text-muted-theme mb-2">The client-side interface.</p><ul class="small mb-0 text-muted-theme"><li>UI/UX Design</li><li>HTML/CSS/JS</li><li>Browser Rendering</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-server fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Backend Layer</h4><p class="small text-muted-theme mb-2">The server-side logic.</p><ul class="small mb-0 text-muted-theme"><li>Server Architecture</li><li>API Endpoints (REST)</li><li>Authentication</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-database fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Database Layer</h4><p class="small text-muted-theme mb-2">Persistent data storage.</p><ul class="small mb-0 text-muted-theme"><li>SQL vs NoSQL</li><li>Schema Design</li><li>Query Optimization</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-cloud-arrow-up fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Deployment</h4><p class="small text-muted-theme mb-2">Hosting and operations.</p><ul class="small mb-0 text-muted-theme"><li>Web Servers</li><li>Domain Management</li><li>CI/CD Pipelines</li></ul></div></div>
+                </div>
+            </div>
+
+            <!-- INTERACTIVE FULL STACK DEMO -->
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-laptop-code text-accent me-3" aria-hidden="true"></i>Interactive Demo: Full Stack Request Flow</h3>
+                <p class="text-muted-theme mb-4">Click <strong>Send Request</strong> below to watch a data packet travel: Frontend &rarr; Backend &rarr; Database &rarr; Backend &rarr; Frontend.</p>
+
+                <div class="fullstack-demo bg-light-theme p-4 p-md-5 rounded-4 border-theme shadow-sm" id="fullstackDemo">
+
+                    <!-- Three layer cards + animated packet track -->
+                    <div class="fs-track-wrapper" id="fsTrackWrapper">
+                        <div class="fs-track" id="fsTrack" aria-hidden="true">
+                            <!-- Animated packet (positioned absolutely) -->
+                            <div class="fs-packet" id="fsPacket">
+                                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                            </div>
+                        </div>
+
+                        <div class="row g-3 fs-layers-row align-items-stretch">
+                            <div class="col-12 col-md-4">
+                                <div class="fs-layer fs-frontend" id="fsLayerFrontend" data-layer="frontend">
+                                    <i class="fa-solid fa-desktop fs-layer-icon" aria-hidden="true"></i>
+                                    <h5 class="fw-bold mb-1">Frontend</h5>
+                                    <small class="d-block opacity-75">Browser / UI</small>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="fs-layer fs-backend" id="fsLayerBackend" data-layer="backend">
+                                    <i class="fa-solid fa-server fs-layer-icon" aria-hidden="true"></i>
+                                    <h5 class="fw-bold mb-1">Backend</h5>
+                                    <small class="d-block opacity-75">API / Logic</small>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="fs-layer fs-database" id="fsLayerDatabase" data-layer="database">
+                                    <i class="fa-solid fa-database fs-layer-icon" aria-hidden="true"></i>
+                                    <h5 class="fw-bold mb-1">Database</h5>
+                                    <small class="d-block opacity-75">SQL Storage</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Status panel -->
+                    <div class="fs-status-panel mt-4" role="region" aria-label="Request flow status">
+                        <div class="fs-status-label small text-muted-theme mb-2">
+                            <i class="fa-solid fa-signal me-1" aria-hidden="true"></i>Status
+                        </div>
+                        <div class="fs-status-message" id="fsStatusMessage">
+                            <i class="fa-solid fa-circle-info me-2 text-accent" aria-hidden="true"></i>
+                            <span>Idle &mdash; press <strong>Send Request</strong> to begin.</span>
+                        </div>
+                        <div class="fs-status-log mt-3" id="fsStatusLog" aria-live="polite" aria-atomic="false"></div>
+                    </div>
+
+                    <!-- Controls -->
+                    <div class="d-flex flex-wrap gap-2 mt-4 justify-content-center">
+                        <button type="button" class="btn btn-accent fw-bold px-4 py-2 rounded-pill shadow-sm" id="btnSendRequest">
+                            <i class="fa-solid fa-paper-plane me-2" aria-hidden="true"></i>Send Request
+                        </button>
+                        <button type="button" class="btn btn-outline-theme px-4 py-2 rounded-pill" id="btnResetDemo">
+                            <i class="fa-solid fa-rotate-left me-2" aria-hidden="true"></i>Reset
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-code text-accent me-3" aria-hidden="true"></i>Full Code Example</h3>
+                <div class="code-wrapper position-relative shadow-sm rounded-4 overflow-hidden">
+<pre><code class="language-javascript">// 1. FRONTEND: Fetch data from Backend API
+fetch('/api/users/1')
+  .then(response => response.json())
+  .then(user => {
+      // Manipulate DOM with received data
+      document.getElementById('profileName').textContent = user.name;
+  })
+  .catch(err => console.error('Frontend Error:', err));
+
+// 2. BACKEND: Express Route handling the request
+app.get('/api/users/:id', async (req, res) => {
+    try {
+        const userId = req.params.id;
+
+        // 3. DATABASE: Securely Querying the SQL Database
+        // Parameterized query prevents SQL Injection
+        const [rows] = await db.execute('SELECT name FROM users WHERE id = ?', [userId]);
+
+        // Send JSON response back to Frontend
+        if (rows.length > 0) {
+            res.json(rows[0]);
+        } else {
+            res.status(404).json({ error: "User not found" });
+        }
+    } catch (error) {
+        res.status(500).json({ error: "Server Error" });
+    }
+});</code></pre>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-list-ol text-accent me-3" aria-hidden="true"></i>Step-by-Step Explanation</h3>
+                <ol class="list-group list-group-numbered list-group-flush bg-transparent rounded-4">
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Frontend Request:</strong> The browser uses the asynchronous <code>fetch()</code> API to send an HTTP GET request to the backend endpoint <code>/api/users/1</code>.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>DOM Update:</strong> Upon receiving a successful JSON response, the client uses DOM manipulation (<code>textContent</code>) to render the data securely.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Backend Route:</strong> The Node/Express server defines a route that listens for incoming HTTP GET requests and extracts the dynamic <code>:id</code> parameter.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Database Query:</strong> The server executes a parameterized SQL query (<code>db.execute</code>) to safely fetch data, inherently preventing SQL injection attacks.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Response Handling:</strong> The server sends back a standard JSON payload or appropriate HTTP status codes (404/500) based on the database result.</li>
+                </ol>
+            </div>
+
+            <div class="row align-items-stretch mb-5">
+                <div class="col-lg-8 mb-4 mb-lg-0">
+                    <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-pen-nib text-accent me-3" aria-hidden="true"></i>Personal Reflection</h3>
+                    <div class="reflection-card p-4 rounded-4 shadow-sm h-100 d-flex flex-column justify-content-center">
+                        <p class="fst-italic text-muted-theme mb-0 lh-lg">
+                            "Before starting CET138, I viewed web development as isolated islands&mdash;HTML and CSS on one side, and mysterious server code on the other. Studying full-stack development was a revelation. It connected the dots for me. I finally understood that the internet relies on continuous, structured conversations via HTTP. Learning how to build an API that talks to a database, and then consuming that API with vanilla JavaScript on the frontend, was immensely satisfying. I realized that full stack development isn't just about knowing multiple languages; it is an architectural mindset. It requires thinking critically about data flow, security boundaries, and user experience simultaneously. This module has given me the confidence to build complete, functional products from scratch rather than just static pages."
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card summary-card border-0 shadow-sm rounded-4 bg-primary text-white h-100">
+                        <div class="card-body p-4">
+                            <h4 class="card-title text-accent mb-4 fw-bold"><i class="fa-solid fa-star me-2" aria-hidden="true"></i>Key Takeaways</h4>
+                            <ul class="mb-0 lh-lg summary-list">
+                                <li><strong>Integration:</strong> Full stack connects UI to data storage.</li>
+                                <li><strong>Communication:</strong> HTTP/REST APIs are the universal translators.</li>
+                                <li><strong>Security:</strong> Validation must occur on both client and server layers.</li>
+                                <li><strong>Responsibility:</strong> A broad skill set allows for better system-wide architectural decisions.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: HTML -->
+        <section id="sec2" class="mb-5 pt-5 content-section border-top-theme" aria-labelledby="sec2-title">
+            <div class="section-header text-center mb-5 mt-4">
+                <h2 id="sec2-title" class="section-title fw-bold title-text">2. HTML5 Structure</h2>
+                <div class="header-line" aria-hidden="true"></div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-brands fa-html5 text-accent me-3" aria-hidden="true"></i>Introduction</h3>
+                <p class="lead-body text-muted-theme">HyperText Markup Language (HTML) is the skeleton of the web. Modern HTML5 goes far beyond simply displaying text; it uses semantic tags to describe the <em>meaning</em> of content, making websites highly accessible to screen readers, optimal for search engines, and easier for developers to maintain.</p>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-lightbulb text-accent me-3" aria-hidden="true"></i>Key Concepts</h3>
+                <div class="row g-4">
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-sitemap fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Semantics</h4><p class="small text-muted-theme mb-2">Meaningful document flow.</p><ul class="small mb-0 text-muted-theme"><li>&lt;header&gt;, &lt;main&gt;, &lt;footer&gt;</li><li>&lt;article&gt;, &lt;section&gt;</li><li>SEO optimization</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-keyboard fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Forms</h4><p class="small text-muted-theme mb-2">Interactive user input.</p><ul class="small mb-0 text-muted-theme"><li>Native input types</li><li>HTML5 Validation</li><li>Accessibility Labels</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-table fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Tables</h4><p class="small text-muted-theme mb-2">Structuring tabular data.</p><ul class="small mb-0 text-muted-theme"><li>&lt;thead&gt;, &lt;tbody&gt;</li><li>&lt;th&gt; scope attributes</li><li>Responsive wrappers</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-universal-access fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Accessibility</h4><p class="small text-muted-theme mb-2">Web for everyone.</p><ul class="small mb-0 text-muted-theme"><li>ARIA Roles</li><li>Alt text for media</li><li>Logical heading hierarchy</li></ul></div></div>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-laptop-code text-accent me-3" aria-hidden="true"></i>Interactive Demo: HTML5 Form</h3>
+                <div class="bg-light-theme p-4 p-md-5 rounded-4 shadow-sm border-theme">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <form id="contactForm" class="needs-validation custom-form" novalidate>
+                                <h4 class="form-heading fw-bold mb-4 text-center">Contact Form</h4>
+                                <div class="form-floating mb-3">
+                                    <input type="text" class="form-control bg-transparent text-theme" id="formName" placeholder="Name" required pattern="[A-Za-z\s]{2,50}" autocomplete="name">
+                                    <label for="formName">Full Name *</label>
+                                    <div class="invalid-feedback">Please enter a valid name (letters only, 2-50 characters).</div>
+                                </div>
+                                <div class="form-floating mb-3">
+                                    <input type="email" class="form-control bg-transparent text-theme" id="formEmail" placeholder="Email" required autocomplete="email">
+                                    <label for="formEmail">Email Address *</label>
+                                    <div class="invalid-feedback">Please provide a valid email address.</div>
+                                </div>
+                                <div class="mb-3 position-relative">
+                                    <label for="formMessage" class="form-label fw-medium small">Your Message *</label>
+                                    <textarea class="form-control bg-transparent text-theme" id="formMessage" rows="4" maxlength="150" required aria-describedby="charCount"></textarea>
+                                    <div class="d-flex justify-content-between mt-1">
+                                        <div class="invalid-feedback m-0">Message cannot be empty.</div>
+                                        <small id="charCount" class="text-muted-theme ms-auto font-mono">0 / 150</small>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-accent w-100 py-3 fw-bold rounded-3 shadow-sm">Send Message <i class="fa-solid fa-paper-plane ms-2" aria-hidden="true"></i></button>
+
+                                <div id="formSuccess" class="alert alert-success mt-4 d-none rounded-3 border-0 shadow-sm d-flex align-items-center" role="alert">
+                                    <i class="fa-solid fa-circle-check fs-4 me-3" aria-hidden="true"></i>
+                                    <div><strong>Success!</strong> Your semantic form submitted perfectly.</div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-code text-accent me-3" aria-hidden="true"></i>Full Code Example</h3>
+                <div class="code-wrapper position-relative shadow-sm rounded-4 overflow-hidden">
+<pre><code class="language-html">&lt;!-- Accessible, Semantic Document Layout --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Semantic Web Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header role="banner"&gt;
+        &lt;nav aria-label="Main Navigation"&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href="#home"&gt;Home&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+
+    &lt;main role="main"&gt;
+        &lt;article&gt;
+            &lt;h1&gt;The Power of Semantics&lt;/h1&gt;
+            &lt;section aria-labelledby="section-title"&gt;
+                &lt;h2 id="section-title"&gt;Why Tags Matter&lt;/h2&gt;
+                &lt;p&gt;Using proper tags helps screen readers navigate efficiently.&lt;/p&gt;
+            &lt;/section&gt;
+        &lt;/article&gt;
+    &lt;/main&gt;
+
+    &lt;footer role="contentinfo"&gt;
+        &lt;p&gt;&amp;copy; 2024 Sanjana Chaudhary&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-list-ol text-accent me-3" aria-hidden="true"></i>Step-by-Step Explanation</h3>
+                <ol class="list-group list-group-numbered list-group-flush bg-transparent rounded-4">
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Document Type &amp; Language:</strong> <code>&lt;!DOCTYPE html&gt;</code> ensures standard rendering, while <code>lang="en"</code> is critical for screen reader pronunciation.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Semantic Landmarks:</strong> Tags like <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code> explicitly define page regions without needing generic <code>&lt;div&gt;</code> wrappers.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>ARIA Attributes:</strong> <code>aria-label</code> and <code>role</code> attributes provide supplementary context to assistive technologies when native tags fall short.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Logical Hierarchy:</strong> The document follows a strict heading structure (H1 -&gt; H2), which allows users to navigate the document via keyboard shortcuts logically.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Content Grouping:</strong> <code>&lt;article&gt;</code> wraps standalone content, while <code>&lt;section&gt;</code> breaks that content into thematic groupings.</li>
+                </ol>
+            </div>
+
+            <div class="row align-items-stretch mb-5">
+                <div class="col-lg-8 mb-4 mb-lg-0">
+                    <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-pen-nib text-accent me-3" aria-hidden="true"></i>Personal Reflection</h3>
+                    <div class="reflection-card p-4 rounded-4 shadow-sm h-100 d-flex flex-column justify-content-center">
+                        <p class="fst-italic text-muted-theme mb-0 lh-lg">
+                            "When I first learned HTML, my code was a massive soup of 'div' and 'span' tags. Everything looked correct visually, so I thought my job was done. Exploring semantic HTML completely shifted my perspective. I learned that HTML is for machines (search engines, screen readers) just as much as it is for humans. Implementing native form validation was particularly eye-opening; I realized how much built-in functionality browsers provide that can save hours of complex JavaScript validation. Building accessible web pages is no longer an afterthought for me; it is the fundamental starting point of all my development projects."
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card quiz-card border-0 shadow-sm rounded-4 h-100 bg-light-theme border-theme">
+                        <div class="card-body p-4 d-flex flex-column justify-content-center">
+                            <h4 class="card-title text-accent mb-4 fw-bold"><i class="fa-solid fa-clipboard-question me-2" aria-hidden="true"></i>Knowledge Check</h4>
+                            <p class="fw-medium small">Which HTML attribute is used to provide text alternatives for images, crucial for screen readers?</p>
+                            <div class="d-grid gap-2 mb-3" role="group" aria-label="Quiz options">
+                                <button type="button" class="btn btn-outline-theme text-start quiz-btn" data-correct="false" data-target="quiz1">A. title="..."</button>
+                                <button type="button" class="btn btn-outline-theme text-start quiz-btn" data-correct="true" data-target="quiz1">B. alt="..."</button>
+                                <button type="button" class="btn btn-outline-theme text-start quiz-btn" data-correct="false" data-target="quiz1">C. src="..."</button>
+                            </div>
+                            <div id="quiz1" class="quiz-feedback d-none small p-2 rounded-3 text-center fw-bold" role="status" aria-live="polite"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: CSS -->
+        <section id="sec3" class="mb-5 pt-5 content-section border-top-theme" aria-labelledby="sec3-title">
+            <div class="section-header text-center mb-5 mt-4">
+                <h2 id="sec3-title" class="section-title fw-bold title-text">3. CSS Styling</h2>
+                <div class="header-line" aria-hidden="true"></div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-brands fa-css3-alt text-accent me-3" aria-hidden="true"></i>Introduction</h3>
+                <p class="lead-body text-muted-theme">Cascading Style Sheets (CSS) transforms plain HTML into visually engaging, responsive layouts. Modern CSS leverages powerful layout algorithms like Flexbox and Grid, dynamic CSS Custom Properties (variables), and hardware-accelerated animations to create immersive user experiences without heavy scripting.</p>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-lightbulb text-accent me-3" aria-hidden="true"></i>Key Concepts</h3>
+                <div class="row g-4">
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-box-open fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Box Model</h4><p class="small text-muted-theme mb-2">Space calculation.</p><ul class="small mb-0 text-muted-theme"><li>Margins &amp; Padding</li><li>Borders &amp; Content</li><li>box-sizing: border-box</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-border-all fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Layout Engines</h4><p class="small text-muted-theme mb-2">Structure arrangement.</p><ul class="small mb-0 text-muted-theme"><li>Flexbox (1D layouts)</li><li>CSS Grid (2D layouts)</li><li>Positioning context</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-mobile-screen fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Responsiveness</h4><p class="small text-muted-theme mb-2">Adapting to devices.</p><ul class="small mb-0 text-muted-theme"><li>Media Queries</li><li>Relative units (rem, vh)</li><li>Fluid typography</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-wand-magic-sparkles fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Modern Features</h4><p class="small text-muted-theme mb-2">Dynamic styling.</p><ul class="small mb-0 text-muted-theme"><li>CSS Variables</li><li>@keyframes Animations</li><li>Transitions &amp; Transforms</li></ul></div></div>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-laptop-code text-accent me-3" aria-hidden="true"></i>Interactive Demo: 3D Transforms &amp; Themes</h3>
+                <div class="bg-light-theme p-4 p-md-5 rounded-4 shadow-sm border-theme text-center" id="cssDemoBox">
+                    <p class="text-muted-theme mb-4">Hover or tap the cards to see native CSS 3D transforms. Click buttons to manipulate CSS Custom Properties via JavaScript.</p>
+
+                    <div class="d-flex justify-content-center gap-3 mb-5 flex-wrap" role="group" aria-label="Theme switcher">
+                        <button type="button" class="btn btn-outline-primary rounded-pill px-4 fw-semibold" id="btnThemePrimary"><i class="fa-solid fa-droplet me-2" aria-hidden="true"></i>Navy</button>
+                        <button type="button" class="btn btn-outline-success rounded-pill px-4 fw-semibold" id="btnThemeGreen"><i class="fa-solid fa-leaf me-2" aria-hidden="true"></i>Forest</button>
+                        <button type="button" class="btn btn-outline-danger rounded-pill px-4 fw-semibold" id="btnThemeRed"><i class="fa-solid fa-fire me-2" aria-hidden="true"></i>Crimson</button>
+                    </div>
+
+                    <div class="d-flex justify-content-center gap-4 flex-wrap">
+                        <!-- Card 1 -->
+                        <div class="flip-card" tabindex="0" role="button" aria-label="HTML flip card">
+                            <div class="flip-card-inner shadow-sm rounded-4">
+                                <div class="flip-card-front d-flex flex-column align-items-center justify-content-center p-3 rounded-4">
+                                    <i class="fa-brands fa-html5 fa-3x mb-2" aria-hidden="true"></i>
+                                    <h5 class="fw-bold m-0">HTML</h5>
+                                </div>
+                                <div class="flip-card-back d-flex align-items-center justify-content-center rounded-4 p-3">
+                                    <p class="small m-0">HyperText Markup Language</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="flip-card" tabindex="0" role="button" aria-label="CSS flip card">
+                            <div class="flip-card-inner shadow-sm rounded-4">
+                                <div class="flip-card-front d-flex flex-column align-items-center justify-content-center p-3 rounded-4">
+                                    <i class="fa-brands fa-css3-alt fa-3x mb-2" aria-hidden="true"></i>
+                                    <h5 class="fw-bold m-0">CSS</h5>
+                                </div>
+                                <div class="flip-card-back d-flex align-items-center justify-content-center rounded-4 p-3">
+                                    <p class="small m-0">Cascading Style Sheets</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="flip-card" tabindex="0" role="button" aria-label="JS flip card">
+                            <div class="flip-card-inner shadow-sm rounded-4">
+                                <div class="flip-card-front d-flex flex-column align-items-center justify-content-center p-3 rounded-4">
+                                    <i class="fa-brands fa-js fa-3x mb-2" aria-hidden="true"></i>
+                                    <h5 class="fw-bold m-0">JS</h5>
+                                </div>
+                                <div class="flip-card-back d-flex align-items-center justify-content-center rounded-4 p-3">
+                                    <p class="small m-0">Vanilla JavaScript</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-code text-accent me-3" aria-hidden="true"></i>Full Code Example</h3>
+                <div class="code-wrapper position-relative shadow-sm rounded-4 overflow-hidden">
+<pre><code class="language-css">/* Define CSS Variable */
+:root {
+    --demo-bg-color: #001f3f;
+}
+
+/* 3D Container Setup */
+.flip-card {
+    background-color: transparent;
+    width: 160px;
+    height: 160px;
+    perspective: 1000px; /* Establishes 3D space */
+}
+
+/* Inner wrapper handles the transition */
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    transform-style: preserve-3d; /* Required for nested 3D */
+}
+
+/* Hover trigger */
+.flip-card:hover .flip-card-inner,
+.flip-card:focus-within .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Faces setup */
+.flip-card-front, .flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden; /* Hides mirror image */
+}
+
+/* Dynamic Front Face styling */
+.flip-card-front {
+    background-color: var(--demo-bg-color);
+    color: white;
+    transition: background-color 0.4s ease;
+}
+
+/* Back Face setup */
+.flip-card-back {
+    transform: rotateY(180deg);
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-list-ol text-accent me-3" aria-hidden="true"></i>Step-by-Step Explanation</h3>
+                <ol class="list-group list-group-numbered list-group-flush bg-transparent rounded-4">
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>CSS Variables:</strong> Variables defined in <code>:root</code> allow for global dynamic theme changes via JavaScript without modifying individual classes.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Perspective:</strong> Applying <code>perspective: 1000px;</code> to the parent wrapper gives the child elements a sense of 3D depth (a vanishing point).</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Preserve-3D:</strong> <code>transform-style: preserve-3d;</code> ensures that the front and back faces exist in 3D space rather than being flattened onto the 2D plane of the inner wrapper.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Hover Rotation:</strong> When the user hovers or focuses, the <code>rotateY(180deg)</code> transform is triggered, rotating the element along the vertical axis smoothly via the declared <code>transition</code>.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Backface Visibility:</strong> <code>backface-visibility: hidden;</code> ensures that when a face is rotated away from the viewer, its reverse image is invisible, revealing the opposite face instead.</li>
+                </ol>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-pen-nib text-accent me-3" aria-hidden="true"></i>Personal Reflection</h3>
+                <div class="reflection-card p-4 rounded-4 shadow-sm h-100 border-start border-4 border-accent bg-light-theme border-theme">
+                    <p class="fst-italic text-muted-theme mb-0 lh-lg">
+                        "CSS has been my favorite topic to explore, yet also the most challenging. I used to struggle immensely with centering items and managing overlapping margins. Discovering CSS Flexbox and Grid felt like receiving a superpower; complex layouts that used to take me hours of frustration are now achieved in three lines of code. Furthermore, learning about CSS variables and animations taught me that CSS is a powerful logical system, not just a paintbrush. Building the 3D flip cards demonstrated how hardware-accelerated CSS properties perform much smoother than relying on JavaScript for animations. I now strive to write modular, scalable CSS that adapts perfectly to any screen size without relying on external libraries for basic structural needs."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: Bootstrap -->
+        <section id="sec4" class="mb-5 pt-5 content-section border-top-theme" aria-labelledby="sec4-title">
+            <div class="section-header text-center mb-5 mt-4">
+                <h2 id="sec4-title" class="section-title fw-bold title-text">4. Bootstrap Framework</h2>
+                <div class="header-line" aria-hidden="true"></div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-brands fa-bootstrap text-accent me-3" aria-hidden="true"></i>Introduction</h3>
+                <p class="lead-body text-muted-theme">Bootstrap 5 is an industry-standard, mobile-first frontend framework. It accelerates development by providing a highly robust 12-column grid system, an extensive utility API for quick styling, and interactive pre-built components that no longer rely on jQuery, resulting in faster and cleaner code.</p>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-lightbulb text-accent me-3" aria-hidden="true"></i>Key Concepts</h3>
+                <div class="row g-4">
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-border-none fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Grid System</h4><p class="small text-muted-theme mb-2">Layout framework.</p><ul class="small mb-0 text-muted-theme"><li>Containers &amp; Rows</li><li>12 Flexible Columns</li><li>Responsive Breakpoints</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-wrench fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Utility Classes</h4><p class="small text-muted-theme mb-2">Rapid prototyping.</p><ul class="small mb-0 text-muted-theme"><li>Spacing (m, p)</li><li>Display (d-flex, d-none)</li><li>Text &amp; Colors</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-cubes fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Components</h4><p class="small text-muted-theme mb-2">Pre-built UI blocks.</p><ul class="small mb-0 text-muted-theme"><li>Modals &amp; Alerts</li><li>Navbars &amp; Dropdowns</li><li>Cards &amp; Badges</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-mobile-button fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Mobile-First</h4><p class="small text-muted-theme mb-2">Design philosophy.</p><ul class="small mb-0 text-muted-theme"><li>Base styles apply to all</li><li>Scale up for MD/LG</li><li>Optimized performance</li></ul></div></div>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-laptop-code text-accent me-3" aria-hidden="true"></i>Interactive Demo: Responsive Components</h3>
+                <div class="bg-light-theme p-4 rounded-4 shadow-sm border-theme">
+                    <div class="row g-4 mb-4">
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card bg-transparent border-theme h-100 rounded-3">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold">Responsive Card <span class="badge bg-danger rounded-pill ms-2">New</span></h5>
+                                    <p class="card-text text-muted-theme small">Resize the window: I take 12 cols on mobile, 6 on tablets, 4 on desktop.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card bg-transparent border-theme h-100 rounded-3">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold">Utility API</h5>
+                                    <p class="card-text text-muted-theme small">Using classes like <code>d-flex</code>, <code>mt-3</code>, and <code>p-4</code> for rapid styling.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 d-flex align-items-stretch">
+                            <div class="card bg-transparent border-theme w-100 rounded-3 d-flex align-items-center justify-content-center p-3">
+                                <button type="button" class="btn btn-accent fw-semibold px-4 rounded-pill shadow-sm" data-bs-toggle="modal" data-bs-target="#bsDemoModal">
+                                    Launch Modal <i class="fa-solid fa-up-right-and-down-left-from-center ms-2" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bootstrap Modal Structure -->
+                <div class="modal fade" id="bsDemoModal" tabindex="-1" aria-labelledby="bsDemoModalLabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content bg-light-theme text-theme border-theme rounded-4 shadow-lg">
+                            <div class="modal-header border-bottom-theme">
+                                <h5 class="modal-title fw-bold" id="bsDemoModalLabel"><i class="fa-brands fa-bootstrap text-purple me-2" aria-hidden="true"></i>Bootstrap Modal</h5>
+                                <button type="button" class="btn-close btn-close-themed" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body text-muted-theme">
+                                <p class="mb-0">This modal is fully functional using exclusively <strong>data-bs-*</strong> HTML attributes. No custom JavaScript event listeners were required to open, animate, or close it.</p>
+                            </div>
+                            <div class="modal-footer border-top-theme">
+                                <button type="button" class="btn btn-outline-secondary rounded-pill" data-bs-dismiss="modal">Close</button>
+                                <button type="button" class="btn btn-accent rounded-pill px-4 fw-semibold" data-bs-dismiss="modal">Understood</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-code text-accent me-3" aria-hidden="true"></i>Full Code Example</h3>
+                <div class="code-wrapper position-relative shadow-sm rounded-4 overflow-hidden">
+<pre><code class="language-html">&lt;!-- Responsive Grid Layout &amp; Modal Integration --&gt;
+&lt;div class="container"&gt;
+    &lt;div class="row g-4"&gt;
+
+        &lt;!-- Responsive Column --&gt;
+        &lt;div class="col-12 col-md-6 col-lg-4"&gt;
+            &lt;div class="card shadow-sm"&gt;
+                &lt;div class="card-body"&gt;
+                    &lt;h5 class="card-title"&gt;Dynamic Grid&lt;/h5&gt;
+                    &lt;p class="card-text"&gt;Adapts to breakpoints automatically.&lt;/p&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;!-- Button triggering Bootstrap JS via data attributes --&gt;
+        &lt;div class="col-12 col-md-6 col-lg-4"&gt;
+            &lt;button type="button" class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#exampleModal"&gt;
+                Open Modal
+            &lt;/button&gt;
+        &lt;/div&gt;
+
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-list-ol text-accent me-3" aria-hidden="true"></i>Step-by-Step Explanation</h3>
+                <ol class="list-group list-group-numbered list-group-flush bg-transparent rounded-4">
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Container &amp; Row:</strong> The <code>.container</code> centers content and sets a max-width, while <code>.row</code> initializes a negative-margin flexbox context. <code>g-4</code> sets consistent gutter spacing between columns.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Mobile-First Classes:</strong> <code>col-12</code> applies to all screen sizes starting from 0px up. The element defaults to full width on mobile devices.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Medium Breakpoint:</strong> At 768px and above, <code>col-md-6</code> overrides the default, forcing the column to take up 50% of the row (6 out of 12 slots).</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Large Breakpoint:</strong> At 992px and above, <code>col-lg-4</code> takes over, making the element consume 33.3% of the row width (4 slots).</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Data Attributes:</strong> <code>data-bs-toggle</code> and <code>data-bs-target</code> connect the button to the hidden modal markup, leveraging Bootstrap's bundled vanilla JS to handle state and animations natively.</li>
+                </ol>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-pen-nib text-accent me-3" aria-hidden="true"></i>Personal Reflection</h3>
+                <div class="reflection-card p-4 rounded-4 shadow-sm h-100 border-start border-4 border-accent bg-light-theme border-theme">
+                    <p class="fst-italic text-muted-theme mb-0 lh-lg">
+                        "Initially, I was hesitant to use frameworks, thinking they would bloat my code or make my designs look generic. Working with Bootstrap 5 entirely changed my mind. The efficiency of the grid system is unparalleled; I learned how to build complex, responsive layouts in minutes rather than hours. Moving away from writing endless custom media queries allowed me to focus more on functionality and user experience. Moreover, studying how Bootstrap dropped jQuery in version 5 highlighted to me the evolution of vanilla JavaScript and modern browser capabilities. I now see Bootstrap not as a crutch, but as a powerful, customizable tool that enforces industry-standard layout practices in professional development environments."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: JavaScript -->
+        <section id="sec5" class="mb-5 pt-5 content-section border-top-theme" aria-labelledby="sec5-title">
+            <div class="section-header text-center mb-5 mt-4">
+                <h2 id="sec5-title" class="section-title fw-bold title-text">5. JavaScript Logic</h2>
+                <div class="header-line" aria-hidden="true"></div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-brands fa-js text-accent me-3" aria-hidden="true"></i>Introduction</h3>
+                <p class="lead-body text-muted-theme">JavaScript breathes life into static HTML documents. As a versatile, high-level programming language, it empowers developers to manipulate the Document Object Model (DOM) in real-time, handle complex asynchronous data fetching, and create persistent, secure, interactive web applications directly in the browser.</p>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-lightbulb text-accent me-3" aria-hidden="true"></i>Key Concepts</h3>
+                <div class="row g-4">
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-code-branch fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">DOM Manipulation</h4><p class="small text-muted-theme mb-2">Changing the page.</p><ul class="small mb-0 text-muted-theme"><li>Selecting elements</li><li>Creating nodes dynamically</li><li>Modifying classes &amp; styles</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-bolt fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Event Listeners</h4><p class="small text-muted-theme mb-2">User interaction.</p><ul class="small mb-0 text-muted-theme"><li>Click, Input, Scroll</li><li>Event Delegation</li><li>Preventing default actions</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-database fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Web Storage API</h4><p class="small text-muted-theme mb-2">Browser memory.</p><ul class="small mb-0 text-muted-theme"><li>localStorage vs Session</li><li>JSON.stringify() parsing</li><li>Persistent state</li></ul></div></div>
+                    <div class="col-md-6 col-xl-3"><div class="concept-card card h-100 p-4 border-0 shadow-sm rounded-4"><i class="fa-solid fa-shield-halved fa-2x mb-3 text-accent" aria-hidden="true"></i><h4 class="card-heading fw-bold">Security &amp; Logic</h4><p class="small text-muted-theme mb-2">Safe coding.</p><ul class="small mb-0 text-muted-theme"><li>Input Sanitization</li><li>Preventing XSS</li><li>Debouncing functions</li></ul></div></div>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-laptop-code text-accent me-3" aria-hidden="true"></i>Interactive Demo: Secure To-Do App</h3>
+                <div class="bg-light-theme p-4 p-md-5 rounded-4 shadow-sm border-theme position-relative overflow-hidden">
+                    <canvas id="confettiCanvas" class="position-absolute top-0 start-0 w-100 h-100 pointer-events-none z-3" aria-hidden="true"></canvas>
+
+                    <div class="row justify-content-center position-relative z-1">
+                        <div class="col-lg-8">
+                            <div class="card bg-transparent border-theme shadow-sm rounded-4">
+                                <div class="card-header bg-transparent border-bottom-theme p-4 d-flex justify-content-between align-items-center">
+                                    <h5 class="fw-bold m-0"><i class="fa-solid fa-list-check me-2 text-accent" aria-hidden="true"></i>Task Manager</h5>
+                                    <span class="badge bg-primary text-white rounded-pill px-3 py-2" id="taskStats" aria-live="polite">Total: 0 | Done: 0</span>
+                                </div>
+                                <div class="card-body p-4">
+                                    <div class="input-group mb-4 shadow-sm rounded-3 overflow-hidden">
+                                        <input type="text" id="taskInput" class="form-control bg-transparent text-theme py-3" placeholder="Add a new task (e.g. Learn APIs)..." aria-label="Enter a new task name" maxlength="100">
+                                        <button class="btn btn-accent fw-semibold px-4" type="button" id="btnAddTask"><i class="fa-solid fa-plus me-1" aria-hidden="true"></i> Add</button>
+                                    </div>
+                                    <ul class="list-group list-group-flush rounded-3 border-theme" id="taskList" aria-label="Task list">
+                                        <li class="list-group-item bg-transparent text-muted-theme text-center py-4 border-0 empty-state">No tasks yet. Add one above!</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-code text-accent me-3" aria-hidden="true"></i>Full Code Example</h3>
+                <div class="code-wrapper position-relative shadow-sm rounded-4 overflow-hidden">
+<pre><code class="language-javascript">/**
+ * Sanitizes user input to prevent Cross-Site Scripting (XSS) attacks.
+ * Creates an isolated DOM element and extracts raw text securely.
+ * @param {string} str - Raw input string
+ * @returns {string} - Sanitized safe string
+ */
+function escapeHtml(str) {
+    const div = document.createElement('div');
+    div.appendChild(document.createTextNode(str));
+    return div.innerHTML;
+}
+
+// Select DOM Elements
+const inputEl = document.getElementById('taskInput');
+const btnAdd  = document.getElementById('btnAddTask');
+
+// Load persistent state from Browser LocalStorage
+let tasksArray = JSON.parse(localStorage.getItem('my_tasks')) || [];
+
+// Event Listener for Adding Tasks
+btnAdd.addEventListener('click', () => {
+    const rawVal = inputEl.value.trim();
+
+    if (rawVal !== '') {
+        // 1. Sanitize input before processing
+        const safeVal = escapeHtml(rawVal);
+
+        // 2. Update state array
+        tasksArray.push({ text: safeVal, completed: false });
+
+        // 3. Save to localStorage (requires stringification)
+        localStorage.setItem('my_tasks', JSON.stringify(tasksArray));
+
+        // 4. Reset UI &amp; re-render
+        inputEl.value = '';
+        renderTasksToDOM();
+    }
+});</code></pre>
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-list-ol text-accent me-3" aria-hidden="true"></i>Step-by-Step Explanation</h3>
+                <ol class="list-group list-group-numbered list-group-flush bg-transparent rounded-4">
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Security First (escapeHtml):</strong> Before data touches the application state, it passes through a custom sanitization function that neutralizes malicious HTML/Script injection.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>State Management:</strong> Data is initialized by reading from the browser's <code>localStorage</code>, parsing the JSON string back into a JavaScript array (or falling back to an empty array).</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Event Binding:</strong> An event listener waits for a click on the "Add" button, capturing and trimming the input value.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>Data Persistence:</strong> Once the safe data is pushed to the array, <code>JSON.stringify()</code> converts the state object into a string, committing it to <code>localStorage</code> so data persists even after refreshing the page.</li>
+                    <li class="list-group-item bg-transparent border-theme py-3"><strong>DOM Re-rendering:</strong> A rendering function iterates over the updated array to dynamically create and append HTML elements representing the current state.</li>
+                </ol>
+            </div>
+
+            <div class="mb-5">
+                <h3 class="subheading d-flex align-items-center"><i class="fa-solid fa-pen-nib text-accent me-3" aria-hidden="true"></i>Personal Reflection</h3>
+                <div class="reflection-card p-4 rounded-4 shadow-sm h-100 border-start border-4 border-accent bg-light-theme border-theme">
+                    <p class="fst-italic text-muted-theme mb-0 lh-lg">
+                        "JavaScript brought my web development journey to life. Transitioning from structural HTML and styling CSS into logical problem-solving was a massive leap. Understanding the Document Object Model (DOM) showed me how websites are essentially living trees of nodes waiting to be manipulated. Building the To-Do list app was a pivotal moment; it forced me to clearly separate my application 'state' (the data array) from the UI rendering logic. Furthermore, learning about XSS vulnerabilities and writing the <code>escapeHtml()</code> function taught me that as a developer, I cannot blindly trust user input. Utilizing browser APIs like LocalStorage and the Canvas element (for the confetti animation) expanded my view of what is possible in the modern browser."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: Best Practices -->
+        <section id="sec6" class="mb-5 pt-5 content-section border-top-theme" aria-labelledby="sec6-title">
+            <div class="section-header text-center mb-5 mt-4">
+                <h2 id="sec6-title" class="section-title fw-bold title-text">6. Development Best Practices</h2>
+                <div class="header-line mb-4" aria-hidden="true"></div>
+                <p class="text-muted-theme max-w-700 mx-auto lead-body">Writing code that works is only step one. Writing professional code means ensuring it is accessible, performant, secure, and maintainable.</p>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center practice-card bg-light-theme border-theme">
+                        <div class="icon-circle bg-primary text-white mx-auto mb-3 shadow"><i class="fa-solid fa-universal-access fa-lg" aria-hidden="true"></i></div>
+                        <h4 class="card-heading fw-bold">Accessibility (a11y)</h4>
+                        <p class="small text-muted-theme mb-0">Ensuring color contrast, semantic HTML, ARIA attributes, and keyboard navigability so the web is usable by everyone.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center practice-card bg-light-theme border-theme">
+                        <div class="icon-circle bg-accent text-primary mx-auto mb-3 shadow"><i class="fa-solid fa-mobile-screen-button fa-lg" aria-hidden="true"></i></div>
+                        <h4 class="card-heading fw-bold">Responsive Design</h4>
+                        <p class="small text-muted-theme mb-0">Adopting a mobile-first approach, utilizing fluid grids, flexible images, and strategic media queries to support all devices.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center practice-card bg-light-theme border-theme">
+                        <div class="icon-circle bg-success text-white mx-auto mb-3 shadow"><i class="fa-solid fa-gauge-high fa-lg" aria-hidden="true"></i></div>
+                        <h4 class="card-heading fw-bold">Performance Optimization</h4>
+                        <p class="small text-muted-theme mb-0">Minifying assets, lazy loading images, debouncing scroll events, and writing efficient CSS/JS to minimize load times.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center practice-card bg-light-theme border-theme">
+                        <div class="icon-circle bg-danger text-white mx-auto mb-3 shadow"><i class="fa-solid fa-shield-halved fa-lg" aria-hidden="true"></i></div>
+                        <h4 class="card-heading fw-bold">Security Basics</h4>
+                        <p class="small text-muted-theme mb-0">Sanitizing user inputs to prevent XSS, using HTTPS, parameterized database queries against SQL injection, and managing CORS.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center practice-card bg-light-theme border-theme">
+                        <div class="icon-circle bg-info text-white mx-auto mb-3 shadow"><i class="fa-solid fa-code fa-lg" aria-hidden="true"></i></div>
+                        <h4 class="card-heading fw-bold">Clean Code Structure</h4>
+                        <p class="small text-muted-theme mb-0">Adhering to DRY principles, writing meaningful comments, separating concerns (MVC), and using consistent naming conventions.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center practice-card bg-light-theme border-theme">
+                        <div class="icon-circle bg-secondary text-white mx-auto mb-3 shadow"><i class="fa-solid fa-code-merge fa-lg" aria-hidden="true"></i></div>
+                        <h4 class="card-heading fw-bold">Version Control (Git)</h4>
+                        <p class="small text-muted-theme mb-0">Using branches for feature development, writing clear commit messages, and managing codebase evolution professionally.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Floating Back to top button -->
+    <button id="backToTop" class="btn btn-accent rounded-circle shadow-lg" aria-label="Back to top" type="button">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer-custom bg-primary text-white py-5 mt-5">
+        <div class="container text-center">
+            <h3 class="fw-bold mb-3 text-accent font-heading">Sanjana Chaudhary</h3>
+            <p class="mb-2 footer-meta">Student ID: <span class="font-mono">bj19ur</span> &middot; CET-138 Full Stack Development</p>
+            <p class="mb-4 text-white-50 small">Designed &amp; Developed for Assignment: 1 Submission &copy; 2026</p>
+
+            <div class="shortcuts-panel mx-auto">
+                <h6 class="text-accent mb-3 text-uppercase tracking-wide small fw-bold">
+                    <i class="fa-regular fa-keyboard me-2" aria-hidden="true"></i>Keyboard Shortcuts
+                </h6>
+                <div class="shortcuts-grid">
+                    <div class="shortcut-item"><kbd>1</kbd><span>Full Stack</span></div>
+                    <div class="shortcut-item"><kbd>2</kbd><span>HTML</span></div>
+                    <div class="shortcut-item"><kbd>3</kbd><span>CSS</span></div>
+                    <div class="shortcut-item"><kbd>4</kbd><span>Bootstrap</span></div>
+                    <div class="shortcut-item"><kbd>5</kbd><span>JavaScript</span></div>
+                    <div class="shortcut-item"><kbd>T</kbd><span>Top</span></div>
+                    <div class="shortcut-item"><kbd>D</kbd><span>Toggle Dark Mode</span></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS CDN Links -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js" defer></script>
+
+    <!-- Custom JS -->
+    <script src="script.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
